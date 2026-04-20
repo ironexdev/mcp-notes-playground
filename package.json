@@ -1,0 +1,14 @@
+{
+  "name": "mcp-notes-playground",
+  "private": true,
+  "version": "0.1.0",
+  "workspaces": ["server", "client"],
+  "scripts": {
+    "build": "npm run build --workspaces",
+    "server:build": "npm run build -w server",
+    "client:build": "npm run build -w client",
+    "client:start": "npm run start -w client",
+    "setup": "npm install && npm run build",
+    "start": "npm install && npm run build && npm run client:start"
+  }
+}
